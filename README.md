@@ -13,12 +13,12 @@ Hi, I am Kaisar Najar, Senior Android Engineer @ Lenskart • Ex-Samsung R&D Ins
 ## Android
 
 - [omnivault](https://github.com/kaisarnajar/omnivault) - All-in-one offline productivity and security hub
-- [hijri-calendar](https://github.com/kaisarnajar/hijri-calendar) - Islamic (Hijri) calendar app
+- [hijri-calendar](https://github.com/kaisarnajar/hijri-calendar) - Hijri calendar app
 
 ## Web
 
 - [muhasabah](https://github.com/kaisarnajar/muhasabah) - Personal life management app
-- [learning-management-system](https://github.com/kaisarnajar/learning-management-system) - Platform for Islamic courses and lectures
+- [learning-management-system](https://github.com/kaisarnajar/learning-management-system) - Platform for courses and lectures
 - [utility-hub](https://github.com/kaisarnajar/utility-hub) - Everyday productivity and developer utilities
 
 ## Skills
