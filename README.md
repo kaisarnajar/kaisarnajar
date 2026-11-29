@@ -8,6 +8,10 @@ Hi, I am Kaisar. I build AI Agents, RAG systems, MCP integrations, and LLMs from
 - **Lenskart** - Senior Android Engineer (Feb 2026 - Present)
 - **Samsung R&D Institute Bangalore** - Software Engineer (Jul 2022 - Feb 2026)
 
+## Education
+
+- **National Institute of Technology, Srinagar** - Computer Science and Engineering (Aug 2018 - Jul 2022)
+
 ## What I am building in AI
 
 - [tiny-gpt](https://github.com/kaisarnajar/tiny-gpt) - An LLM built from scratch (tokenization, embeddings, attention, Transformer)
