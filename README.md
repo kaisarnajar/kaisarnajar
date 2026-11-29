@@ -1,7 +1,7 @@
 **About me**
 -
 
-Hi, I am Kaisar Najar, Senior Android Engineer @ Lenskart • Ex-Samsung R&D Institute Bangalore. I build mobile apps used at scale, and now I am building at the intersection of mobile and AI: AI Agents, RAG, MCP, and LLMs from scratch.
+Hi, I am Kaisar, Senior Android Engineer @ Lenskart • Ex-Samsung R&D Institute Bangalore. I build mobile apps used at scale, and now I am building at the intersection of mobile and AI: AI Agents, RAG, MCP, and LLMs from scratch.
 
 ## What I am building in AI
 
