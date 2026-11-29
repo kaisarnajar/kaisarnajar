@@ -30,4 +30,3 @@ Hi, I am Kaisar Najar, Senior Android Engineer @ Lenskart • Ex-Samsung R&D Ins
 You can connect with me on:
 
 - [LinkedIn](https://www.linkedin.com/in/kaisarnajar/)
-- [GitHub](https://github.com/kaisarnajar)
