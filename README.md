@@ -10,7 +10,7 @@ Hi, I am Kaisar. I build AI Agents, RAG systems, MCP integrations, and LLMs from
 
 ## Education
 
-- **National Institute of Technology, Srinagar** - Computer Science and Engineering (Aug 2018 - Jul 2022)
+- **National Institute of Technology, Srinagar** - B.Tech in Computer Science and Engineering, CGPA: 8.261 (Aug 2018 - Jul 2022)
 
 ## What I am building in AI
 
