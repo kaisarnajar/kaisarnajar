@@ -1,28 +1,33 @@
 **About me**
 -
 
-Hi, I am Kaisar Najar, a Software Engineer. I build Android apps, web apps, and AI projects, and I enjoy learning by building things from scratch.
+Hi, I am Kaisar Najar, Senior Android Engineer @ Lenskart • Ex-Samsung R&D Institute Bangalore. I build mobile apps used at scale, and now I am building at the intersection of mobile and AI: AI Agents, RAG, MCP, and LLMs from scratch.
 
-## My Projects
+## What I am building in AI
 
-**AI**
+- [tiny-gpt](https://github.com/kaisarnajar/tiny-gpt) - An LLM built from scratch (tokenization, embeddings, attention, Transformer)
+- [coding-ai-tutor](https://github.com/kaisarnajar/coding-ai-tutor) - An AI coding tutor using RAG, MCP, and AI agents
+- [second-brain](https://github.com/kaisarnajar/second-brain) - A fully offline Android app with on-device RAG, private by design
+- [weather-ai-agent](https://github.com/kaisarnajar/weather-ai-agent) - An AI weather assistant with natural language and tool calling
 
-- [tiny-gpt](https://github.com/kaisarnajar/tiny-gpt) - Build a Large Language Model from scratch
-- [coding-ai-tutor](https://github.com/kaisarnajar/coding-ai-tutor) - AI coding tutor exploring RAG, MCP, and AI agents
-- [weather-ai-agent](https://github.com/kaisarnajar/weather-ai-agent) - AI weather assistant using natural language
+## Android
 
-**Android**
-
-- [second-brain](https://github.com/kaisarnajar/second-brain) - Offline "second brain" with on-device RAG
 - [omnivault](https://github.com/kaisarnajar/omnivault) - All-in-one offline productivity and security hub
 - [hijri-calendar](https://github.com/kaisarnajar/hijri-calendar) - Islamic (Hijri) calendar app
 
-**Web**
+## Web
 
 - [muhasabah](https://github.com/kaisarnajar/muhasabah) - Personal life management app
 - [learning-management-system](https://github.com/kaisarnajar/learning-management-system) - Platform for Islamic courses and lectures
 - [utility-hub](https://github.com/kaisarnajar/utility-hub) - Everyday productivity and developer utilities
 
+## Skills
+
+**Android:** Kotlin, Jetpack Compose, Coroutines, Room, Hilt, Firebase, App Architecture & Performance
+
+**AI:** LLMs, AI Agents, RAG, MCP, Embeddings, Prompt Engineering, Python
+
 You can connect with me on:
 
+- [LinkedIn](https://www.linkedin.com/in/kaisarnajar/)
 - [GitHub](https://github.com/kaisarnajar)
