@@ -27,6 +27,9 @@ Hi, I am Kaisar Najar, Senior Android Engineer @ Lenskart • Ex-Samsung R&D Ins
 
 **AI:** LLMs, AI Agents, RAG, MCP, Embeddings, Prompt Engineering, Python
 
+**DSA:** Solved 900+ problems on [LeetCode](https://leetcode.com/u/kaisarnajar/)
+
 You can connect with me on:
 
 - [LinkedIn](https://www.linkedin.com/in/kaisarnajar/)
+- [LeetCode](https://leetcode.com/u/kaisarnajar/)
