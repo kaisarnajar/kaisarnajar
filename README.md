@@ -6,7 +6,7 @@ Hi, I am Kaisar. I build AI Agents, RAG systems, MCP integrations, and LLMs from
 ## Experience
 
 - **Lenskart** - Senior Android Engineer (Feb 2026 - Present)
-- **Samsung R&D Institute Bangalore** (Jul 2022 - Feb 2026)
+- **Samsung R&D Institute Bangalore** - Software Engineer (Jul 2022 - Feb 2026)
 
 ## What I am building in AI
 
