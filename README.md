@@ -21,6 +21,7 @@ Hi, I am Kaisar. I build AI Agents, RAG systems, MCP integrations, and LLMs from
 
 ## Android
 
+- [learning-management-system-android](https://github.com/kaisarnajar/learning-management-system-android) - Android app for an online learning and LMS platform
 - [omnivault](https://github.com/kaisarnajar/omnivault) - All-in-one offline productivity and security hub
 - [hijri-calendar](https://github.com/kaisarnajar/hijri-calendar) - Hijri calendar app
 
