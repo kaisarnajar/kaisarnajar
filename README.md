@@ -1,7 +1,7 @@
 **About me**
 -
 
-Hi, I am Kaisar, Senior Android Engineer @ Lenskart • Ex-Samsung R&D Institute Bangalore. I build mobile apps used at scale, and now I am building at the intersection of mobile and AI: AI Agents, RAG, MCP, and LLMs from scratch.
+Hi, I am Kaisar. I build AI Agents, RAG systems, MCP integrations, and LLMs from scratch, with a focus on bringing AI to mobile and on-device. By day, I am a Senior Android Engineer @ Lenskart • Ex-Samsung R&D Institute Bangalore.
 
 ## What I am building in AI
 
@@ -23,9 +23,9 @@ Hi, I am Kaisar, Senior Android Engineer @ Lenskart • Ex-Samsung R&D Institute
 
 ## Skills
 
-**Android:** Kotlin, Jetpack Compose, Coroutines, Room, Hilt, Firebase, App Architecture & Performance
-
 **AI:** LLMs, AI Agents, RAG, MCP, Embeddings, Prompt Engineering, Python
+
+**Android:** Kotlin, Jetpack Compose, Coroutines, Room, Hilt, Firebase, App Architecture & Performance
 
 **Problem Solving:** Solved **900+ Data Structures & Algorithms problems** on [LeetCode](https://leetcode.com/u/ksir_najar/)
 
