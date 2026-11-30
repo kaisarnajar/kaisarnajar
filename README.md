@@ -14,6 +14,7 @@ Hi, I am Kaisar. I build AI Agents, RAG systems, MCP integrations, and LLMs from
 
 ## What I am building in AI
 
+- [forgeline](https://github.com/kaisarnajar/forgeline) - An AI coding agent built from scratch that reads, writes and fixes code
 - [tiny-gpt](https://github.com/kaisarnajar/tiny-gpt) - An LLM built from scratch (tokenization, embeddings, attention, Transformer)
 - [coding-ai-tutor](https://github.com/kaisarnajar/coding-ai-tutor) - An AI coding tutor using RAG, MCP, and AI agents
 - [second-brain](https://github.com/kaisarnajar/second-brain) - A fully offline Android app with on-device RAG, private by design
