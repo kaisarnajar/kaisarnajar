@@ -12,7 +12,7 @@ Hi, I am Kaisar. I am exploring AI Engineering by building AI Agents, RAG system
 
 - **National Institute of Technology, Srinagar** - B.Tech in Computer Science and Engineering, CGPA: 8.261 (Aug 2018 - Jul 2022)
 
-## What I am building in AI
+## AI
 
 - [tiny-gpt](https://github.com/kaisarnajar/tiny-gpt) - An LLM built from scratch (tokenization, embeddings, attention, Transformer)
 - [forgeline](https://github.com/kaisarnajar/forgeline) - An AI coding agent built from scratch that reads, writes and fixes code
