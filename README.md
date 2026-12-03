@@ -1,7 +1,7 @@
 **About me**
 -
 
-Hi, I am Kaisar. I build AI Agents, RAG systems, MCP integrations, and LLMs from scratch, with a focus on bringing AI to mobile and on-device. By day, I am a Senior Android Engineer @ Lenskart • Ex-Samsung R&D Institute Bangalore.
+Hi, I am Kaisar. I am exploring AI Engineering by building AI Agents, RAG systems, MCP integrations, and LLMs from scratch. By day, I am a Senior Android Engineer @ Lenskart • Ex-Samsung R&D Institute Bangalore.
 
 ## Experience
 
