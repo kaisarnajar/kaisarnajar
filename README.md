@@ -28,8 +28,8 @@ Hi, I am Kaisar. I am exploring AI Engineering by building AI Agents, RAG system
 
 ## Web
 
-- [muhasabah](https://github.com/kaisarnajar/muhasabah) - Personal life management app
 - [learning-management-system](https://github.com/kaisarnajar/learning-management-system) - Platform for courses and lectures
+- [muhasabah](https://github.com/kaisarnajar/muhasabah) - Personal life management app
 - [utility-hub](https://github.com/kaisarnajar/utility-hub) - Everyday productivity and developer utilities
 
 ## Skills
