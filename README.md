@@ -34,7 +34,7 @@ Hi, I am Kaisar. I am exploring AI Engineering by building AI Agents, RAG system
 
 ## Skills
 
-**AI:** LLMs, AI Agents, RAG, MCP, Embeddings, Prompt Engineering, Python
+**AI Engineering:** LLMs, AI Agents, RAG, MCP, Embeddings, Prompt Engineering, Python
 
 **Android:** Kotlin, Jetpack Compose, Coroutines, Room, Hilt, Firebase, App Architecture & Performance
 
