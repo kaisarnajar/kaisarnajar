@@ -1,11 +1,11 @@
 **About me**
 -
 
-Hi, I am Kaisar. I am exploring AI Engineering by building AI Agents, RAG systems, MCP integrations, and LLMs from scratch. By day, I am a Software Development Engineer @ Lenskart • Ex-Samsung Research & Development Institute Bangalore.
+Hi, I am Kaisar. I am exploring AI Engineering by building AI Agents, RAG systems, MCP integrations, and LLMs from scratch. By day, I am a Software Engineer @ Lenskart • Ex-Samsung Research & Development Institute Bangalore.
 
 ## Experience
 
-- **Lenskart** - Software Development Engineer (Feb 2026 - Present)
+- **Lenskart** - Software Engineer (Feb 2026 - Present)
 - **Samsung Research & Development Institute Bangalore** - Software Engineer (Jul 2022 - Feb 2026)
 
 ## Education
