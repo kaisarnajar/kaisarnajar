@@ -18,6 +18,7 @@ Hi, I am Kaisar. I am exploring AI Engineering by building AI Agents, RAG system
 - [forgeline](https://github.com/kaisarnajar/forgeline) - An AI coding agent that reads, writes and fixes code
 - [second-brain](https://github.com/kaisarnajar/second-brain) - A fully offline Android app with on-device RAG, private by design
 - [weather-ai-agent](https://github.com/kaisarnajar/weather-ai-agent) - An AI weather assistant with natural language and tool calling
+- [tapster](https://github.com/kaisarnajar/tapster) - An AI agent that operates your Android phone from plain-language instructions
 - [coding-ai-tutor](https://github.com/kaisarnajar/coding-ai-tutor) - An AI coding tutor using RAG, MCP, and AI agents
 
 ## Android
