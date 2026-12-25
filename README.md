@@ -3,7 +3,9 @@
 
 Hi, I am Kaisar. I am exploring AI Engineering by building AI Agents, RAG systems, MCP integrations, and LLMs from scratch. By day, I am a Software Engineer at Lenskart. Before that, I worked at Samsung Research & Development Institute Bangalore.
 
-![GitHub stars](https://img.shields.io/github/stars/kaisarnajar?affiliations=OWNER&style=flat&label=Stars)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kaisarnajar/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-900%2B_solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/ksir_najar/)
+[![GitHub stars](https://img.shields.io/github/stars/kaisarnajar?affiliations=OWNER&style=for-the-badge&logo=github&label=Stars&color=2EA043)](https://github.com/kaisarnajar?tab=repositories&sort=stargazers)
 
 ## Experience
 
