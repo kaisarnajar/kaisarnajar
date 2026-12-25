@@ -3,6 +3,8 @@
 
 Hi, I am Kaisar. I am exploring AI Engineering by building AI Agents, RAG systems, MCP integrations, and LLMs from scratch. By day, I am a Software Engineer at Lenskart. Before that, I worked at Samsung Research & Development Institute Bangalore.
 
+![GitHub stars](https://img.shields.io/github/stars/kaisarnajar?affiliations=OWNER&style=flat&label=Stars)
+
 ## Experience
 
 - **Lenskart** - Software Engineer (Feb 2026 - Present)
