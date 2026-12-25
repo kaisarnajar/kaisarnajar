@@ -22,9 +22,10 @@ Hi, I am Kaisar. I am exploring AI Engineering by building AI Agents, RAG system
 - [weather-ai-agent](https://github.com/kaisarnajar/weather-ai-agent) - An AI weather assistant with natural language and tool calling
 - [coding-ai-tutor](https://github.com/kaisarnajar/coding-ai-tutor) - An AI coding tutor using RAG, MCP, and AI agents
 
-## Android
+## Mobile
 
 - [lms-android](https://github.com/kaisarnajar/lms-android) - Android app for an online learning and LMS platform
+- [lms-ios](https://github.com/kaisarnajar/lms-ios) - iOS app for an online learning and LMS platform
 - [omnivault](https://github.com/kaisarnajar/omnivault) - All-in-one offline productivity and security hub
 - [hijri-calendar](https://github.com/kaisarnajar/hijri-calendar) - Hijri calendar app
 - [muhasabah](https://github.com/kaisarnajar/muhasabah) - Android app for personal life management
