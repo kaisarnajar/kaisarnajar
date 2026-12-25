@@ -47,8 +47,3 @@ Hi, I am Kaisar. I am exploring AI Engineering by building AI Agents, RAG system
 **Android:** Kotlin, Jetpack Compose, Coroutines, Room, Hilt, Firebase, App Architecture & Performance
 
 **Problem Solving:** Solved **900+ Data Structures & Algorithms problems** on [LeetCode](https://leetcode.com/u/ksir_najar/)
-
-You can connect with me on:
-
-- [LinkedIn](https://www.linkedin.com/in/kaisarnajar/)
-- [LeetCode](https://leetcode.com/u/ksir_najar/)
