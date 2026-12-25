@@ -26,9 +26,9 @@ Hi, I am Kaisar. I am exploring AI Engineering by building AI Agents, RAG system
 
 - [lms-android](https://github.com/kaisarnajar/lms-android) - Android app for an online learning and LMS platform
 - [lms-ios](https://github.com/kaisarnajar/lms-ios) - iOS app for an online learning and LMS platform
+- [muhasabah](https://github.com/kaisarnajar/muhasabah) - Android app for personal life management
 - [omnivault](https://github.com/kaisarnajar/omnivault) - All-in-one offline productivity and security hub
 - [hijri-calendar](https://github.com/kaisarnajar/hijri-calendar) - Hijri calendar app
-- [muhasabah](https://github.com/kaisarnajar/muhasabah) - Android app for personal life management
 
 ## Web
 
