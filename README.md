@@ -3,10 +3,6 @@
 
 Hi, I am Kaisar. I am exploring AI Engineering by building AI Agents, RAG systems, MCP integrations, and LLMs from scratch. By day, I am a Software Engineer at Lenskart. Before that, I worked at Samsung Research & Development Institute Bangalore.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kaisarnajar/)
-[![LeetCode](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fleetcode.com%2Fgraphql%3Fquery%3D%257BmatchedUser%2528username%253A%2522ksir_najar%2522%2529%257BsubmitStatsGlobal%257BacSubmissionNum%257Bdifficulty%2520count%257D%257D%257D%257D&query=%24.data.matchedUser.submitStatsGlobal.acSubmissionNum%5B0%5D.count&label=LeetCode&suffix=%20solved&color=FFA116&style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/ksir_najar/)
-[![GitHub stars](https://img.shields.io/github/stars/kaisarnajar?affiliations=OWNER&style=for-the-badge&logo=github&label=Stars&color=2EA043)](https://github.com/kaisarnajar?tab=repositories&sort=stargazers)
-
 ## Experience
 
 - **Lenskart** - Software Engineer (Feb 2026 - Present)
@@ -47,3 +43,8 @@ Hi, I am Kaisar. I am exploring AI Engineering by building AI Agents, RAG system
 **Android:** Kotlin, Jetpack Compose, Coroutines, Room, Hilt, Firebase, App Architecture & Performance
 
 **Problem Solving:** Data Structures & Algorithms, with 650+ Medium and Hard problems solved
+
+You can connect with me on:
+
+- [LinkedIn](https://www.linkedin.com/in/kaisarnajar/)
+- [LeetCode](https://leetcode.com/u/ksir_najar/)
