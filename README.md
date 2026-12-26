@@ -25,10 +25,10 @@ Hi, I am Kaisar. I am exploring AI Engineering by building AI Agents, RAG system
 ## Mobile
 
 - [lms-android](https://github.com/kaisarnajar/lms-android) - Android app for an online learning and LMS platform
-- [lms-ios](https://github.com/kaisarnajar/lms-ios) - iOS app for an online learning and LMS platform
 - [muhasabah](https://github.com/kaisarnajar/muhasabah) - Android app for personal life management
 - [omnivault](https://github.com/kaisarnajar/omnivault) - All-in-one offline productivity and security hub
 - [hijri-calendar](https://github.com/kaisarnajar/hijri-calendar) - Hijri calendar app
+- [lms-ios](https://github.com/kaisarnajar/lms-ios) - iOS app for an online learning and LMS platform
 
 ## Web
 
@@ -42,7 +42,7 @@ Hi, I am Kaisar. I am exploring AI Engineering by building AI Agents, RAG system
 
 **Android:** Kotlin, Jetpack Compose, Coroutines, Room, Hilt, Firebase, App Architecture & Performance
 
-**Problem Solving:** Solved **915** Data Structures & Algorithms problems, including **650+** Medium and Hard
+**Problem Solving:** Solved **900+** Data Structures & Algorithms problems, including **650+** Medium and Hard
 
 You can connect with me on:
 
