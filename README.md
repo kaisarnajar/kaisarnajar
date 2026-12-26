@@ -16,7 +16,7 @@ Hi, I am Kaisar. I am exploring AI Engineering by building AI Agents, RAG system
 
 - [tiny-gpt](https://github.com/kaisarnajar/tiny-gpt) - An LLM built from scratch (tokenization, embeddings, attention, Transformer)
 - [forgeline](https://github.com/kaisarnajar/forgeline) - An AI coding agent that reads, writes and fixes code
-- [voice-ai-agent](https://github.com/kaisarnajar/voice-ai-agent) - A real-time voice agent that listens, understands, and responds (in progress)
+- [voice-ai-agent](https://github.com/kaisarnajar/voice-ai-agent) - A real-time voice agent that listens, understands, and responds
 - [second-brain](https://github.com/kaisarnajar/second-brain) - A fully offline Android app with on-device RAG, private by design
 - [tapster](https://github.com/kaisarnajar/tapster) - An AI agent that operates your Android phone from plain-language instructions
 - [weather-ai-agent](https://github.com/kaisarnajar/weather-ai-agent) - An AI weather assistant with natural language and tool calling
